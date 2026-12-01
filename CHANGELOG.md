@@ -1,5 +1,11 @@
 # Changelog
 
+## kiln-microspool 0.1.3 (Kiln OS plugin)
+
+- `plugin.json` now says which Klipper hosts the plugin runs on: `"hosts": ["klippy", "kiln-host"]`
+  (Kiln OS plugin API 1.13). It was checked on both. Kiln OS 1.12 and older ignore the line, so
+  installs there work as before.
+
 ## kiln-microspool 0.1.2 (Kiln OS plugin)
 
 - New setting `allow_hosts` in `[microspool]`: more names the web page may be opened by, such as
